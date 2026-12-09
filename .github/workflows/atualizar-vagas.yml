@@ -1,1 +1,181 @@
+name: Atualizar oportunidades e executar QA de integridade
 
+on:
+  push:
+    paths:
+      - '.github/workflows/atualizar-vagas.yml'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'data/concursos-curados.json'
+      - 'index.html'
+      - 'termos.html'
+      - 'privacidade.html'
+      - 'cookies.html'
+      - 'ads.txt'
+  schedule:
+    # 00h17, 06h17, 12h17 e 18h17 em Brasília (UTC-3).
+    - cron: '17 3,9,15,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: painel-oportunidades-atualizacao
+  cancel-in-progress: false
+
+jobs:
+  atualizar-validar-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Executar testes automatizados
+        id: tests
+        continue-on-error: true
+        run: node --test tests/*.test.mjs
+
+      - name: Atualizar referências de emprego (com retentativas)
+        id: jobs
+        continue-on-error: true
+        run: node scripts/atualizar.mjs
+
+      - name: Atualizar concursos e descobrir manchetes (com retentativas)
+        id: contests
+        continue-on-error: true
+        run: node scripts/atualizar-concursos.mjs
+
+      - name: Executar QA comercial
+        id: commercial
+        continue-on-error: true
+        run: node scripts/qa-comercial.mjs
+
+      - name: Executar QA de integridade
+        id: integrity
+        continue-on-error: true
+        run: node scripts/qa-integridade.mjs
+
+      - name: Resumo da execução
+        if: always()
+        env:
+          TESTS: ${{ steps.tests.outcome }}
+          JOBS: ${{ steps.jobs.outcome }}
+          CONTESTS: ${{ steps.contests.outcome }}
+          COMMERCIAL: ${{ steps.commercial.outcome }}
+          INTEGRITY: ${{ steps.integrity.outcome }}
+        run: |
+          {
+            echo "## Painel de Oportunidades — execução automática"
+            echo ""
+            echo "| Etapa | Resultado |"
+            echo "|---|---|"
+            echo "| Testes | $TESTS |"
+            echo "| Atualização de empregos | $JOBS |"
+            echo "| Concursos/manchetes | $CONTESTS |"
+            echo "| QA comercial | $COMMERCIAL |"
+            echo "| QA de integridade | $INTEGRITY |"
+            echo ""
+            echo "Horários previstos: 00h17, 06h17, 12h17 e 18h17 (Brasília). O GitHub pode atrasar a fila."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publicar catálogos aprovados
+        if: steps.tests.outcome == 'success' && steps.jobs.outcome == 'success' && steps.contests.outcome == 'success' && steps.integrity.outcome == 'success'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html data/atualizacoes.json data/concursos.json data/qa-status.json data/commercial-qa.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: atualizar oportunidades e relatórios QA'
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+      - name: Arquivar relatórios QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: painel-oportunidades-qa-${{ github.run_number }}
+          path: |
+            data/qa-status.json
+            data/commercial-qa.json
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Gerar pacote ZIP da versão
+        id: package
+        if: steps.tests.outcome == 'success' && steps.jobs.outcome == 'success' && steps.contests.outcome == 'success' && steps.integrity.outcome == 'success' && steps.commercial.outcome == 'success'
+        run: |
+          VERSION="$(sed -n '1s/.*Versão \([0-9][0-9.]*\).*/\1/p' README.md)"
+          test -n "$VERSION"
+          ARCHIVE="$RUNNER_TEMP/painel-de-oportunidades-v${VERSION}.zip"
+          zip -r "$ARCHIVE" . -x ".git/*"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "archive=$ARCHIVE" >> "$GITHUB_OUTPUT"
+
+      - name: Disponibilizar pacote ZIP
+        if: steps.package.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: painel-de-oportunidades-v${{ steps.package.outputs.version }}
+          path: ${{ steps.package.outputs.archive }}
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Monitorar falhas e recuperação
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          TESTS: ${{ steps.tests.outcome }}
+          JOBS: ${{ steps.jobs.outcome }}
+          CONTESTS: ${{ steps.contests.outcome }}
+          COMMERCIAL: ${{ steps.commercial.outcome }}
+          INTEGRITY: ${{ steps.integrity.outcome }}
+        with:
+          script: |
+            const names = {
+              TESTS: 'Testes automatizados',
+              JOBS: 'Atualização de empregos',
+              CONTESTS: 'Atualização de concursos',
+              COMMERCIAL: 'QA comercial',
+              INTEGRITY: 'QA de integridade'
+            };
+            const failed = Object.entries(names)
+              .filter(([key]) => process.env[key] !== 'success')
+              .map(([key, name]) => `- ${name}: ${process.env[key] || 'não executado'}`);
+            const title = '[Automação] Falha na atualização do Painel';
+            const {owner, repo} = context.repo;
+            const issues = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', per_page: 100
+            });
+            const existing = issues.data.find(issue => issue.title === title && !issue.pull_request);
+            if (failed.length) {
+              const body = [
+                'A rotina automática do Painel de Oportunidades encontrou falha(s).',
+                '',
+                ...failed,
+                '',
+                `Execução: ${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`,
+                '',
+                'Verifique os logs e os relatórios QA antes de republicar dados.'
+              ].join('\n');
+              if (existing) {
+                await github.rest.issues.update({owner, repo, issue_number: existing.number, body});
+              } else {
+                await github.rest.issues.create({owner, repo, title, body});
+              }
+            } else if (existing) {
+              await github.rest.issues.update({
+                owner, repo, issue_number: existing.number, state: 'closed',
+                state_reason: 'completed',
+                body: existing.body + '\n\nRecuperação confirmada em execução completa: ' +
+                  `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`
+              });
+            }
