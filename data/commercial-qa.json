@@ -1,0 +1,146 @@
+{
+  "version": "7.0.0",
+  "generatedAt": "2026-12-09T12:53:48.158Z",
+  "status": "blocked",
+  "summary": {
+    "total": 22,
+    "passed": 18,
+    "failed": 4,
+    "blockers": 2,
+    "warnings": 2
+  },
+  "checks": [
+    {
+      "name": "Portal público v7.0.0 identificado",
+      "passed": true,
+      "detail": "Versão deve estar alinhada no portal e no README.",
+      "severity": "critical"
+    },
+    {
+      "name": "Termos de Uso publicados",
+      "passed": true,
+      "detail": "Página termos.html deve existir.",
+      "severity": "critical"
+    },
+    {
+      "name": "Política de Privacidade publicada",
+      "passed": true,
+      "detail": "Página privacidade.html deve existir.",
+      "severity": "critical"
+    },
+    {
+      "name": "Política de Cookies publicada",
+      "passed": true,
+      "detail": "Página cookies.html deve existir.",
+      "severity": "critical"
+    },
+    {
+      "name": "Links legais na navegação do rodapé",
+      "passed": true,
+      "detail": "As três páginas legais devem estar acessíveis pelo rodapé.",
+      "severity": "critical"
+    },
+    {
+      "name": "Consentimento antes do carregamento do AdSense",
+      "passed": true,
+      "detail": "O script do AdSense deve ser carregado apenas após a escolha de aceitar.",
+      "severity": "critical"
+    },
+    {
+      "name": "ads.txt presente",
+      "passed": true,
+      "detail": "ads.txt precisa conter uma linha de autorização válida.",
+      "severity": "critical"
+    },
+    {
+      "name": "Identificador AdSense consistente",
+      "passed": true,
+      "detail": "Conferir publisher ID com a conta Google AdSense.",
+      "severity": "critical"
+    },
+    {
+      "name": "Atualização automática preservada",
+      "passed": true,
+      "detail": "Workflow deve executar os dois motores.",
+      "severity": "critical"
+    },
+    {
+      "name": "Agendamento quatro vezes ao dia",
+      "passed": true,
+      "detail": "Workflow deve executar quatro vezes por dia no horário de Brasília.",
+      "severity": "critical"
+    },
+    {
+      "name": "Retentativas automáticas habilitadas",
+      "passed": true,
+      "detail": "Consultas externas devem ter até três tentativas controladas.",
+      "severity": "critical"
+    },
+    {
+      "name": "Monitoramento automático de falhas",
+      "passed": true,
+      "detail": "Workflow deve abrir/atualizar issue de falha e fechá-la após recuperação.",
+      "severity": "critical"
+    },
+    {
+      "name": "Testes automatizados preservados",
+      "passed": true,
+      "detail": "Workflow deve executar a suíte Node.",
+      "severity": "critical"
+    },
+    {
+      "name": "Funcionalidades originais preservadas",
+      "passed": true,
+      "detail": "Vagas, importação/exportação, concursos, manchetes, contador, guia e projetos.",
+      "severity": "critical"
+    },
+    {
+      "name": "Fontes e disclaimer de vagas presentes",
+      "passed": true,
+      "detail": "O portal deve distinguir manchetes de oportunidades confirmadas.",
+      "severity": "critical"
+    },
+    {
+      "name": "Campos jurídicos obrigatórios preenchidos",
+      "passed": false,
+      "detail": "Há campos de identificação/contato ainda pendentes. Substitua os marcadores antes de publicar.",
+      "severity": "critical"
+    },
+    {
+      "name": "Canal de atendimento publicado",
+      "passed": true,
+      "detail": "O e-mail de atendimento informado deve aparecer nas páginas legais.",
+      "severity": "high"
+    },
+    {
+      "name": "Catálogo de empregos recente",
+      "passed": false,
+      "detail": "Última geração: 2026-12-08T21:26:53.006Z. Janela exigida: 8 horas.",
+      "severity": "critical"
+    },
+    {
+      "name": "Curadoria de concursos revisada recentemente",
+      "passed": false,
+      "detail": "Última conferência: 2026-10-15. Janela interna de revisão: 14 dias.",
+      "severity": "high"
+    },
+    {
+      "name": "Concursos vencidos identificados e sinalizados",
+      "passed": false,
+      "detail": "5 registros com prazo encerrado permanecem na curadoria; precisam ser arquivados ou reconferidos.",
+      "severity": "high"
+    },
+    {
+      "name": "Sem promessas de emprego ou aprovação",
+      "passed": true,
+      "detail": "Aviso de responsabilidade precisa estar visível.",
+      "severity": "critical"
+    },
+    {
+      "name": "Editor não possui credenciais embutidas",
+      "passed": true,
+      "detail": "Não incluir senhas ou tokens no frontend estático.",
+      "severity": "critical"
+    }
+  ]
+}

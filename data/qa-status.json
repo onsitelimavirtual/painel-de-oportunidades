@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "Painel de Oportunidades de Emprego",
   "engine": "QA Integridade 1.0",
-  "generatedAt": "2026-11-26T21:43:07.843Z",
-  "status": "passed_with_warnings",
-  "summary": "Integridade estrutural aprovada com 3 alerta(s) para revisão.",
+  "generatedAt": "2026-12-09T12:53:48.194Z",
+  "status": "failed",
+  "summary": "2 falha(s) crítica(s); publicação bloqueada.",
   "totals": {
     "checks": 28,
-    "passed": 28,
-    "failed": 0,
+    "passed": 26,
+    "failed": 2,
     "warnings": 3
   },
   "metrics": {
-    "jobReferences": 12,
+    "jobReferences": 20,
     "contestRecords": 5,
     "contestsInRegistrationPeriod": 0,
     "contestsWithExpiredDeadline": 5,
@@ -27,7 +27,7 @@
     },
     {
       "name": "empregos_atualizacao_recente",
-      "passed": true,
+      "passed": false,
       "detail": "O catálogo de empregos deve ter sido gerado nas últimas 8 horas e não pode estar no futuro."
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "name": "concursos_atualizacao_recente",
-      "passed": true,
+      "passed": false,
       "detail": "O catálogo de concursos deve ter sido compilado nas últimas 8 horas e não pode estar no futuro."
     },
     {
@@ -151,9 +151,9 @@
       "detail": "A interface deve apresentar o contador agregado de acessos com namespace e chave fixos."
     },
     {
-      "name": "agenda_duas_vezes_ao_dia",
+      "name": "agenda_quatro_vezes_ao_dia",
       "passed": true,
-      "detail": "O GitHub Actions deve agendar duas execuções diárias: 06h17 e 18h17 no horário de Brasília."
+      "detail": "O GitHub Actions deve agendar quatro execuções diárias: 00h17, 06h17, 12h17 e 18h17 no horário de Brasília."
     },
     {
       "name": "qa_antes_da_publicacao",
@@ -164,7 +164,7 @@
   "warnings": [
     {
       "code": "CONTEST_CURATED_STALE",
-      "message": "A curadoria de concursos foi conferida há 42 dias. É necessária revisão humana de editais, retificações, suspensões e cancelamentos."
+      "message": "A curadoria de concursos foi conferida há 55 dias. É necessária revisão humana de editais, retificações, suspensões e cancelamentos."
     },
     {
       "code": "NO_CONTESTS_IN_PERIOD",
@@ -175,5 +175,16 @@
       "message": "5 concurso(s) possuem prazo informado encerrado e serão exibidos como encerrados, não como inscrições abertas."
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "code": "CHECK_FAILED",
+      "check": "empregos_atualizacao_recente",
+      "message": "O catálogo de empregos deve ter sido gerado nas últimas 8 horas e não pode estar no futuro."
+    },
+    {
+      "code": "CHECK_FAILED",
+      "check": "concursos_atualizacao_recente",
+      "message": "O catálogo de concursos deve ter sido compilado nas últimas 8 horas e não pode estar no futuro."
+    }
+  ]
 }

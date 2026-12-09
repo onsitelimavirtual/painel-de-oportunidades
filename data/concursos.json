@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-11-26T21:43:07.334Z",
+  "generatedAt": "2026-12-08T21:26:53.745Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,116 +85,116 @@
   ],
   "leads": [
     {
-      "id": "lead-34115f62c71acd6b",
-      "title": "Educação de SP abre inscrições para concurso com 5.000 vagas de professores nesta quinta-feira (26) - agenciasp.sp.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZbWdqZ3JwVEZRbVlHaF9vb0lsMzZBNHFYbW1mVTIzN28yMndDaFhDT3l6S3pLaUM3cTVTZ1QxNG5IV1RUbDRNRVljX05TZ2V4b3ltVVhoZzQwV1NtLVN5X0ZzdUctMnlNSVZDdGs1OHF6bmZTZTdr?oc=5",
-      "published": "2026-11-26",
-      "source": "https://www.agenciasp.sp.gov.br"
+      "id": "lead-87954d8385607cd4",
+      "title": "Inscrições para concurso público do IMA continuam abertas até 14 de dezembro - noticias.sc.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R5bXVHakFwaHFDWGhicHE3Yk14cjd1UEpNc0dLZkxtNkNOUXpEZm9rS1dFbHBsOFJWN1NhcTNza2dIUWFqci1lWTBlOUdKWUxKRjVXT0JKeXVxOG5ybkVaUGtlbzBRREwxVDRrZ3I0MUoxQmpqeF9IVl9PNlRFQVE1NHdzMjFEX0lIX3lkM1FjblVnaEhkbHJSNk1yMEtzTjJHWVlhcw?oc=5",
+      "published": "2026-12-08",
+      "source": "https://noticias.sc.gov.br"
     },
     {
-      "id": "lead-b43910f326682b18",
-      "title": "Coren-SP abre inscrições para concurso público com vagas para enfermeiros - Coren-SP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzJBU0wwUkhNRW5RSmpQemRhUF9lb2ZmWThJZEFxOGc1amx5Ym1lVUNaWncwSTlubnEwSUlSaUZnMTVqcHZZcWN1SVFob3JGN3AzU0FoZG54U0tZc2Z1R29peG90andJc012T0ZwZkwwbURQb2o2MU1WcVhoTlN0RTVRT2x1dTg5MFVYdEVweHJ3STVsVDNfZmJzWWYtVkZnR05DdnNCQjQ2QWNLUzg4bi1XRVc?oc=5",
-      "published": "2026-11-26",
-      "source": "https://portal.coren-sp.gov.br"
+      "id": "lead-f75c0c03b3f6988b",
+      "title": "Edital de Concurso Público nº 417/2026 - Abertura das Inscrições - Vera Cruz / RS",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaU1hFV0FJdXBfOGZOSFQ3azh1Y3NuWWptcnRWMjhvNnp6MGpycklVYlJoZWdBYnlQZUxIRGRjVEVxUk1yVVFfUWk1V1dQZEFSTkVfS2g2Rk1zbDZGVk51RFA3bVJDQQ?oc=5",
+      "published": "2026-12-08",
+      "source": "https://www.veracruz.rs.gov.br"
     },
     {
-      "id": "lead-328b22eb11b50c5d",
-      "title": "Concurso Público nº 001/2026:... - Prefeitura de Iepê",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXNPa2lZT3V6Q19BaHNPM3RpUzUtYjVBdFJTNTczcmR1Y0UwNjZTeHZDQVZhWFA1WHhpclExSGxjZkdsVjlVQ0dBR0JEckxqSXJrNzZRSUZad2w4QXgzQVE1M3RWQ0hTVnR6cC1aRzFpa0pQbEctS3k2LWtsNjlvTWY2TUx6bDJsejdwZUFwSWg3YkFWU2R3dDRPRUNaRlNjM3RjZXdwUjEwT3pTOVF4aXdFWURnQQ?oc=5",
-      "published": "2026-11-26",
-      "source": "https://www.iepe.sp.gov.br"
-    },
-    {
-      "id": "lead-b9f155ff2704e8b7",
-      "title": "Concurso Público do Cofen Oferece Oportunidades para 13 Cargos de Nível Superior - Biblioteca Virtual de Enfermagem - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01WY0NXYXlsM2NaWXpIZEtWdWhRS09EcDVfeVdnaUlxUFZ0ekF6TE1CTmxSdXI5eTh4b3J6eTF5Vl91OFNzOEg0aV9LNXlNZlBfTG1DZmExNmM4d2l3dlU5aUliMS1CQXJPczlEWUk3dllYOHB0V3NpYlAxSTlZUmxfVmZrdlprdnBrSTlNaVNaZG81cDZKZ0RTQlZ5MXZMdWdrbENwSGtqMzZTRUlCNlVUbw?oc=5",
-      "published": "2026-11-26",
-      "source": "https://biblioteca.cofen.gov.br"
-    },
-    {
-      "id": "lead-b10cef2b164872f5",
+      "id": "lead-113a25b9297e31bc",
       "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHZnZTFqSUc0am55ZE1SemlkRjhpbmFXT1ZLamgzMzJtVXNtd3VVa0hIaGlRdU5STjQ0UjFSX3gyZGNqNVBRVDhUSDAzMl90QjlRaURzVzhLRWx4RU1MaXBpRkp2WlFzczJ6OWpRam5DWHhGcm5ncl9JZDVEeFNnTHo3LVZ3eFgxSzJIb3NKWmJfZ0t3bVNNWDU1QmxtY2kwaFZiMzRxLUJWQXRkYXBsRnY2RzMxQWFMTjJOZzNsTExRODlWV3c?oc=5",
-      "published": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
+      "published": "2026-12-07",
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-ff33df5a828970c4",
-      "title": "Universidade de Brasília registra 11,7 mil inscrições no PAS 3 Subprograma 2024 - Cebraspe",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTA2U0h0WDNsY2pjUEFfNHBESHZSSFVjYXVlNVRsY3VvUWpMNFVDQ2FUSlRmMUtIc2d1X0VOUXRFWExsR3dxSDktTnNFUDFBRVd2WkEwNkNRTWVmWW16RmUxcVdEQ3RwU0hEaWJtR0JrRGd0RUFVTzlzMU9MUzl0Q1U4YnMtN1B2VXBmSVVPelZLQnZEY005bldVMUI0dVlEVnVKaXhUSURmSjA?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cebraspe.org.br"
+      "id": "lead-69eb7b393f28c131",
+      "title": "Osasco abre concurso público para 107 vagas em diversos cargos - Prefeitura de Osasco",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTcyVFRFY01mODRsZ1JUR05FLW9lZElTRnFMb25IQ1REQkFpdlRLeXluYkNfNjJ0NzRrUVZYQXZLZk5MOV9QWXlQOV9QanJUVEtRZXEyd1hxYnRxdTQ4YS1WM2ExWFNLVFd5bmpJNGdIR1RLOXdlUTN2OE1KdG1KMFpZSDhtWDJmcFRObG5hUGd2QQ?oc=5",
+      "published": "2026-12-07",
+      "source": "https://osasco.sp.gov.br"
     },
     {
-      "id": "lead-5bfaeaaca022c4e1",
-      "title": "Concurso público do Cofen oferece oportunidades para 13 cargos de nível superior - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnZnY2ItZnlhUFV2TlNkekxUVWZXNmdXN01rRTFaQXpkLWlxVHllQUo0TEhkdVA0X2t1aDZMMnh1ekwzY3BkaFhpSFZLZ1F5TDRoTllTS2hWUHRqQUlzaTRYUUQxVlMtRThqRnY2Qm9mamg2VmItdjBlS2NxcXNfOUhHVE1fYUxBNURWbUxwaFdVTng3dXo3bkl0MmpyajJyUUdYOUNwNlU3QQ?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cofen.gov.br"
+      "id": "lead-7dc88e288b6a0782",
+      "title": "Concursos e Outros Processos - Prefeitura Municipal de Pedra Dourada - MG",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUpqaV9sd2lBM1hFQzhmTTVaYWt4ZVFuUGhHUFNublM3b3dZWF8yb2MtUVFicFp2UE4xeGVHTHRfeWVraDlXNWtCS0VWLTVCQ0hXdVFaN2FoZXlvTWtJM2xid1lLSG02LWJnV25xSmZBTjY0T19BSEgtNklLaFJlejBYWExFeWFxNm4wQXpSaFl2UVJkSWdtX21CVldQRFJpcWlYNURLT243aVpueW5NMXlzZTM?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.pedradourada.mg.gov.br"
     },
     {
-      "id": "lead-b6788fd5726375d9",
-      "title": "EDITAL Nº 1/2026 CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESERVA PARA CARGOS DE NÍVEL SUPERIOR - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUEZvTXNrV2VBVDN5Y3dzSU9nVkR2eTV3blF5WUY5ODIwblZFbVZjNnAtYzNzX2hxYktMRWZveDdRM1JDczVPaFhJTjZRcFBwUVhuZ2tpazJsVVEyWEZNWWJ3UHlfV0RPS29UXzFmc2ZmdjZFUEduTGlndGg2Z0ZYVURCQlE3MTJVRXlOMnpZeVpJTGdXcU5HSnpOQWdLUVFQVnJjMkRfQkl0OXdWTmVrQ2ZVV202UktKT1hrXzJmYU9fLWdTUVRIUk1hemNkOTMxbkxLU1pabXREMTU5bE8xMQ?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cofen.gov.br"
+      "id": "lead-4afa7e530bb811cb",
+      "title": "Primeiro dia do concurso da Prefeitura de Curitiba leva 12,8 mil candidatos aos locais de prova - Prefeitura de Curitiba",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWg0OXBBeklBdThLZlQ3TWpoQ1hkMjdLOWVEaFhyWUZqbVY4a2FUUlpyU3VMMnhRa0puME4zYnpwQkh1NV9kM0tKY0xfMGsyZ1hieFlnT1cwUEEyRVIwZWxzbFZuSEdKRGFfLU1VSEtlTFcwcjRZOWhjLXE4RC03UVdkbWNobTNrVHVNYTgzVENVdF9nN2poMjAxUGFKS283M2ZGX0pfTGVZckhXSnJoTTZlT0RVaEU1a3V0R1VnREh2elVlWmFCUWNCdms2REF6VjRDMEFHMA?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.curitiba.pr.gov.br"
     },
     {
-      "id": "lead-7a5b902fe61aadfb",
-      "title": "Concurso da Prefeitura de Chapecó prevê 91 vagas - Prefeitura de Chapecó",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUjF3QWZva2h6MWxWUVN1U2lfblQtVlVmWWpKRnBuSHdWRll0SUtTSklyOUtVUmEtUzlCSWZicVM5X2JmQVBXNGtxZW1DVzhZNHlkQTBQYTE2aXBDNE1KQjRUb0tWOUE3RS04NVFYNkZsdExQR2xTZXM2eDB0c0tUalFFcXlTbFBocTkyZ0xyTXRiX0hCbTNN?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.chapeco.sc.gov.br"
+      "id": "lead-c2c532e5a9820d6a",
+      "title": "SMECD divulga classificação das inscrições, lista de contemplados e lista de espera para a etapa... - São Lourenço do Sul",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUUFHM2tndkIyZEc3WFV3cWtacWliNXd0cUVvRTByMlkxZGlSMnM4dExndGpGUmxidnNzblUwcnBtbzAwUEVEcVd2ZnZMTWlnWEo5NmJmUWdhQnNKWkh3Qm1MWFNJQldBcXg4OERVbUIwdGk4ZlJ0SGdBN1lZajJ5R3JkUUhtMTlZdWZMQlVmMXliaEQtUjREYlZ1bEllNk1vWkgyWEVNZExqWWczRGxqR1VVOF9lN2dnNkZCNkVoNnhfODBWcjRrN3NlV3BONHNibTdpTXczOU5DcGpLVTZ5R25wNktaZE40eVhldl9xcllIYS1iSHgxQUk2Ym02b3BZ?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.saolourencodosul.rs.gov.br"
     },
     {
-      "id": "lead-2af2b628c808dd4d",
-      "title": "MEC oferta cerca de 70 mil vagas em formação continuada em educação especial inclusiva - Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDdvelFYVU9ra1hnbHVHaF96Z0JVNFVrNHM3cHpnY3Nmd2dYSlJfSXdOWXEtQTVYcDEtRkxYMUU2anlFZ0lzbWwwOXA2a043S3p5NEZoUms0el9Sc1pHc2tKbkI0RFFLcnJjZ2lPOXpnRlN4MktLTjBzS1BjUlRLdVZNcEQ0ZFk4U2pWLTdQOF90TDhFeENjWlBIY24wdU1jTGpfZGtkak9OOWdubnNUZDhmLXZCMldXVlMwQXBKSmJBMEVIR1FEZzU5VXlENW1KUUhHUG1jTThYMGJoejVubg?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.gov.br"
+      "id": "lead-3f1c05219951fe09",
+      "title": "Prefeitura de São Francisco de Goiás abre inscrições para Concurso Público com 86 vagas imediatas - Prefeitura de São Francisco de Goiás",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTJOWEp1TC14VzFUWlJnUk9BOXB4MUYwTHFHbHZRWGNmX0pQQzFENkV3QlcxYmFPMm1kQVZ0RW5jWTA2bjJQbjU0ZzFxNS1XYTFTSWo0VnBrQ3JPY1FwZE9oY2d1a1ZoWjg2TUlZZmNEM1BZMXNXQ19uUHdNX2VQM3FDcWlBbUNVN1ViMGM3eGpHb0U4OGhMMU5hdDBxNTN6a1FrU1pvdzI4M2hCb21uSWJ1RUEwc052R2V5S1hOa2VlN3Q2bzd2cGdzMjJmVGZzU1E?oc=5",
+      "published": "2026-12-07",
+      "source": "https://saofranciscodegoias.go.gov.br"
     },
     {
-      "id": "lead-16670bf643eec995",
-      "title": "PREFEITURA MUNICIPAL DE JANDIRA EDITAL DE CHAMAMENTO PÚBLICO EMERGENCIAL Nº 003/2026 A Prefeitura Municipal de Jandira, por in - Jandira",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUTZoZGdxYnQybTYwTmsybER5U0ZFcGJIb1BRUU9iM0NsOUIxMFlTZS1ZNkhSUEhYNjNNbTFscWgzUVZXTkVNTlJOQVFCTzJ4XzNUeWlORUJWSTgtZTQ0aXRubmRNSnA4d1NZb3J0bXJhVjN4V295SjVBd1VzQUVNSXFVZ2UtZ3ZmU3hHV2RBSVRYaHBOTTQzZ0lXSjM1bVJzczJfdi12TmJJQ1N0QjE1VHhsM294WGgwa202enY4V0lzZ3RKVklzdVpVcldYS0VwMlNHd2xjMDN6aWxjcVZjUw?oc=5",
-      "published": "2026-11-25",
-      "source": "https://apisite.jandira.sp.gov.br"
+      "id": "lead-406c2d0de3433d4d",
+      "title": "Concurso Público 02/2025 PMC/CAMARA - Convcação para nomeação/posse (CAMARA MUNICIPAL DE CATALÃO) - Prefeitura Municipal de Catalão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHNWTGcyVkpOeDY0aDQxdHZ6U1VfZmJzZ0FMSzg1VVNlU3hxYjducG91Smw4d1h6OFY4NFhnM2Z5MW5fWk5NdnpKU3gtMlpib0Voa3d6aExkYkVnaGRIdmRrZW1lZ0haRThNZHJDZ1VhM1FGRHZ1QWZyaXlqVm42dE5neVUtTmZYSTlNUGQxMDhFemJ1LUw0dmI5Ync4cnhGU0V1WnJmQ29mdHBWNFViVUhuLWN1Z1RBYk1DMWM0MklHVkVLVWYybFEyMTdtcW9zYTIxcDZR?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.catalao.go.gov.br"
     },
     {
-      "id": "lead-464c866ea111d67e",
-      "title": "PREFEITURA DE ORÓS PRORROGA INSCRIÇÕES DO CONCURSO PÚBLICO COM 95 VAGAS - Prefeitura de Orós",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGNSSkxzVW8xMzNuYXo1b3NRRXV5N1hCSjhYNUxFT3NhbmhqemdLM29mZHFnVUJHMDRialRkZVh0Qjg4bTJIT0xweU5naExnMTZ2TG9qWXZ2RDg5SHpSWkQ1Rm1ZcGd0LUZUMnBLcm9Qd1JuRDlhX0ZOWFFwTXBNaU0zek9ycTdVa0R5M2RB?oc=5",
-      "published": "2026-11-25",
-      "source": "https://oros.ce.gov.br"
+      "id": "lead-4c103ffecef2a257",
+      "title": "1 EDITAL DE DIVULGAÇÃO DOS RECURSOS DAS SOLICITAÇÕES DE ISENÇÃO CONCURSO PÚBLICO - 003/2026 O Município da Estância Bal - Município de Praia Grande",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GUU5Da1FGSnZCa19MdmtWM0V1azMwZFB5Y3lHQTZtTXBVOWFyRkNjY2JXaGVLNE95eG9WQ0FpMFhFSG9hV3BvbTFXcEJBSFFqRHR4WUxUb3V4WkNhRXR6S2ZNZTczNWhtSy1mZg?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.praiagrande.sp.gov.br"
     },
     {
-      "id": "lead-c0d3a32c9e843de0",
-      "title": "ÚLTIMO DIA DE INSCRIÇÕES PARA O CONCURSO PÚBLICO DE CRUZ DO ESPÍRITO SANTO - Prefeitura de Cruz do Espírito Santo",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMHI2RW9STlFRMmZPS1BDSWdqZy1FRjVfbVlGQTNmOVVzWm5RSDZqQzkwbjBSbnpqcFZkSkNCR0RWSUpHMHRpTWgwMWRrWDZ1MjJFeW1GSktqLUpETWVSNGE3eV8xa0JEM18yMFBJeDlCODJoUWV0eHFPUy1adjFzdTFFOVIxWksyU1J4QVlpd3JqVk5VSkVNcGU0bDZDZG9BS0QtQjBFWF9keEp3WGFzYjBzQnNxMkxUOGRFQzV3?oc=5",
-      "published": "2026-11-25",
-      "source": "https://cruzdoespiritosanto.pb.gov.br"
-    },
-    {
-      "id": "lead-8a51d0d110295353",
-      "title": "PREFEITURA DE ORÓS PRORROGA INSCRIÇÕES DO CONCURSO PÚBLICO COM 95 VAGAS - Prefeitura de Orós",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ickpUVENaNVhjZEZsZlNBSXNLX3puUmtFU3lERnlOU0djNGdJWnFYRDQzc2oyREJvSjZKVVJOUWRCbnpvOExJN1VvbWtSdw?oc=5",
-      "published": "2026-11-25",
-      "source": "https://oros.ce.gov.br"
-    },
-    {
-      "id": "lead-6eb2a96dd7eb8e2d",
-      "title": "Ed_42_2026_SEMEC_Porto_Velho_Res_Final_Titulos_Final_Concurso - UnB",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbFExQXJRSm9LajFsRkdobnVJTm9PWUtZc1Y0ZE13dTk5RFlyT212X1FYOFVSOXJWYl9KVEw0N21UYkRTVE5tajc1TUJ1aWVGLUNRNXlPVDI4T2dKYWhnVWhHZHlEem9IU3VEbmVjTkZuNl9fUkdZajAzMVBaVmRTc2lPN24xR2g0cVBPem9WSzZfRGZuYzJpMkRMZzY4Qm1UN21nUk5QUU1mMkJ2Z3l0eXFzUjdRdTY2UkVhbHdVdXQ1a050ZlBHRVZIaDlESDRmQl9lQW0tTQ?oc=5",
-      "published": "2026-11-24",
+      "id": "lead-164e06c28770e326",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGJ6cWVCdzl4S1BNTWJydGR5c2hfVkV4VS1ibjdEYThKWk9IQkExWnJxa3ZUZXhnemdKZF9NSldmMFFyc0ZzYkItYVhSeVJzNERQS0N0Z3IzM0ppYWM0R01YTlFZSWc1X3VOekNHZU5fNGRIOFlwYzlsR3F5aVVYMnJLVjNxWl9IbktvZWlzR3ZkeHczcXY3cnQ1YlU3RXgyMGhnTmNLeGNhSkc2bWxTQzU4VTV0MXBBdzY0RGNvYkFPdmNVaF9ZSlVuM05wR1ZhLWUw?oc=5",
+      "published": "2026-12-06",
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-cd50fd18328d9031",
-      "title": "GOVERNO DO ESTADO DE PERNAMBUCO SECRETARIA DE ADMINISTRAÇÃO – SAD/PE SECRETARIA DE DEFESA SOCIAL – SDS/PE CONCURSO PÚBLIC - Cebraspe",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFJaTVN2SzREdTZELTlXSGlIV2J0UWVtWEhSOE5rZGwzWmt5SWFRdG5aOUlBcERsT2lpMS1nM1lRbzgtMkZwTHJYdHlSVUwxN3pEQjBlNE54WGlOR2pCc1gweEthbUF5Y0FBNlBzNFVZV3h5bnl6dnlfZ212bzVhQlZUMTlzQktHaEZNNmhuT0pETks3cFdXWXM4bFpzaTRvbE16Y1ZpLVQ2WXFGYS1BRDVEUjdRM19xc3hJRlJpckNOUQ?oc=5",
-      "published": "2026-11-24",
+      "id": "lead-48bb1ce641408a2e",
+      "title": "Prefeitura de Manaus realiza aplicação das provas do concurso público da Manausprev com mais de 18 mil inscritos - Prefeitura de Manaus",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmdkN05pUmdrRVU5RjJFTkhPaGtDME10bWhvZVp0eHJSWkhlUmxrUGVJbzZHWDlPR1dJMlNZbmg1NTVhU2pRWGxkZ3kwd1NaR3QyT1l5bnFVeW1nUUtoWGtRME9MZ3RSdU5GbEt4Wk9pU0tvbHRQcXBvbE9TUkpfeUUtSQ?oc=5",
+      "published": "2026-12-06",
+      "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-c23da97cb6807346",
+      "title": "Após quase uma década, Prefeitura realiza concurso público na Educação - Prefeitura de Porto Velho",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jSDV0YlJuSkUwMmVNRTdnQ3BfNUNGZnl4X3Zoczh5NDMyYnhzOXlMZEVZQTJQLWpoVjQ0MExEYTRlOTItaHh0ckV3Z1c3d2thSVFvQ3RrU1Q1TG81RFZQMQ?oc=5",
+      "published": "2026-12-06",
+      "source": "https://agencia.portovelho.ro.gov.br"
+    },
+    {
+      "id": "lead-b0f9e41f772269bb",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PRO - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZk55eGNocXlPTDYyd0xwVVVBQUZDaE9YVlBKRVNxbk8zalVtLWZkTUM4dzdVbWRHTlR4dl9Ib2dnVXFZN3JUR0dYT1NNQTFtdDhGTjBOTFJqdkliQjZsTDI4OWR4WWtpcG1oY2tMREhGZjl3X0Y0WnFCQUQzN1h4TXFCZG4wUG5Gb3prcTNDZW5yc1lkT2hzV3k5bFI0SzA4MzI1dTVfdzRjc1JFV3RLRDVaYjJ6V3pQTnl5MGFJbjVpWWdHYzEtWEg5aVFJdw?oc=5",
+      "published": "2026-12-05",
       "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-ab22503a0c3a34c9",
+      "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - Prefeitura de Santa Luzia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEZEeDluVGZmSDR1U0RvSFphdTNsMFN5bElseDhaRy1zS3JPbEdJT0Jad2pqZENHb0xvLTR3WXRSakx5LS1QaFM1N0pvaWVCSmRfNnhTSXRNcnF6YWJxcVV1SkZFN1B5S0VTeV90bDZXVXNMcEF0OWFjcXVieEpZSnl0YVVJV0xrN0pnTDZHbGhjZE5qVjNkeHdDcWdtV0taRVZ0VVVicFQzc2NjY2c?oc=5",
+      "published": "2026-12-05",
+      "source": "https://www.santaluzia.mg.gov.br"
+    },
+    {
+      "id": "lead-d57b65125a144f91",
+      "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - DOESL – SANTA LUZIA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEVWclBITzhxX2RKRkdyTFRBeTFNdW5Ka2tCbGo3QnFqc1FPMl9hQUI1NnBtcGJYOEhxcndDck5CVjg0SDg2NGtOZDF2MWR4Rk5zNTk4N0dTckRBbUNpR2FxME55VFdPbE9HTGVja2x3cENKVnIwVVlEQUlQWmZIa2prTDJlaGlIUVpjUWhfWS1SLWNuU0FweVhUUEt3NGUwUkNhR0ZtVmtQUHpBa09oMw?oc=5",
+      "published": "2026-12-05",
+      "source": "https://dom.santaluzia.mg.gov.br"
     }
   ]
 }
